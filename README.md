@@ -33,13 +33,6 @@ A four-person minor project at Kathmandu Engineering College, 2026.
 
 Open `VisionNav.xcodeproj` in Xcode and run it on an iPhone with LiDAR (Pro models, 12 Pro or newer).
 
-## Limits
-
-- This is a student project. It has not been tested with visually impaired users and should not be relied on for safety.
-- Navigation needs an internet connection.
-- The fallback route does not reliably follow real streets.
-- The speech settings apply to navigation, not to object detection.
-
 ## Team
 
 Nirdesh Pudasaini, Pawan Dahal, Pratik Ghimire and Shishir Dhungel.
