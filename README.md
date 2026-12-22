@@ -4,6 +4,8 @@ An iPhone app that helps visually impaired people get around. It uses the camera
 
 A four-person minor project at Kathmandu Engineering College, 2026.
 
+A student project, not yet tested with visually impaired users.
+
 <p>
   <img src="docs/home.png" width="230" alt="Home screen with Object Detection and Navigation buttons">
   <img src="docs/settings.png" width="230" alt="Settings screen with voice volume, speech rate and feedback mode">
